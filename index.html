@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron & Oak | Bespoke Architectural Fabrication & Custom Furniture</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Iron & Oak Studio builds ultra-premium custom furniture, architectural metalwork, and bespoke commercial spaces. Blending raw structural strength with creative luxury design.">
+    <meta name="keywords" content="custom furniture, architectural metalwork, bespoke design build, iron and oak, luxury woodcraft, local business fabrication">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Iron & Oak | Premium Architectural Fabrication">
+    <meta property="og:description" content="Blending raw industrial strength with creative luxury design. Bespoke furniture and metalwork.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero_showroom.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Structured Data (JSON-LD) for Local Business SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Iron & Oak Studio",
+      "image": "assets/hero_showroom.png",
+      "description": "Bespoke architectural fabrication, custom furniture, and commercial fit-outs.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "742 Craftsmith Way, Suite A",
+        "addressLocality": "Metropolis",
+        "addressRegion": "NY",
+        "postalCode": "10001",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.7128,
+        "longitude": -74.0060
+      },
+      "url": "https://ironandoak.studio",
+      "telephone": "+15558902040",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="dark-theme">
+    
+    <!-- Global Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-nav sticky-header">
+        <div class="nav-container">
+            <a href="#" class="brand-logo" id="logoLink">
+                <span class="logo-metal">IRON</span><span class="logo-divider">&amp;</span><span class="logo-wood">OAK</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#about" class="nav-link">Philosophy</a></li>
+                    <li><a href="#services" class="nav-link">Capabilities</a></li>
+                    <li><a href="#estimator" class="nav-link">Bespoke Estimator</a></li>
+                    <li><a href="#portfolio" class="nav-link">Works</a></li>
+                    <li><a href="#contact" class="nav-link contact-btn">Start A Build</a></li>
+                </ul>
+            </nav>
+            
+            <div class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" role="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-overlay" style="background-image: url('assets/hero_showroom.png');"></div>
+            <div class="hero-grid">
+                <div class="hero-content scroll-reveal">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-screwdriver-wrench"></i> Bespoke Architectural Studio
+                    </div>
+                    <h1 class="hero-title">
+                        Strong Wood.<br>
+                        <span class="highlight-text">Tensioned Steel.</span><br>
+                        Creative Luxury.
+                    </h1>
+                    <p class="hero-subtitle">
+                        We blend industrial-grade engineering with sculptural art. From structural architectural installations to heirloom-quality live-edge furniture.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary magnetic-btn" id="btnHeroContact">
+                            <span>Discuss a Project</span>
+                            <i class="fa-solid fa-arrow-right-long"></i>
+                        </a>
+                        <a href="#portfolio" class="btn btn-secondary" id="btnHeroWorks">
+                            <span>Explore Works</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-featured-card scroll-reveal delay-2">
+                    <div class="card-glass">
+                        <span class="card-meta">Current Studio Masterpiece</span>
+                        <h3>The Obsidian Walnut</h3>
+                        <p>A 12ft live-edge black walnut boardroom table fused with liquid charcoal resin and floating brass brackets.</p>
+                        <div class="card-footer">
+                            <span class="location"><i class="fa-solid fa-location-dot"></i> Hand-built locally</span>
+                            <a href="#portfolio" class="card-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-scroll-indicator">
+                <span>SCROLL DOWN</span>
+                <div class="mouse-icon">
+                    <span class="wheel"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="section-container">
+                <div class="stats-grid">
+                    <div class="stat-item scroll-reveal">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-num" data-val="120">0</span><span class="stat-plus">+</span>
+                        </div>
+                        <p class="stat-label">Bespoke Projects Completed</p>
+                    </div>
+                    <div class="stat-item scroll-reveal delay-1">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-num" data-val="15">0</span><span class="stat-plus">yrs</span>
+                        </div>
+                        <p class="stat-label">Combined Master Craftsmanship</p>
+                    </div>
+                    <div class="stat-item scroll-reveal delay-2">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-num" data-val="100">0</span><span class="stat-plus">%</span>
+                        </div>
+                        <p class="stat-label">Locally Sourced Solid Hardwoods</p>
+                    </div>
+                    <div class="stat-item scroll-reveal delay-3">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-num" data-val="4.9">0</span><span class="stat-plus">★</span>
+                        </div>
+                        <p class="stat-label">Average Client Satisfaction Rating</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy / About Section -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <div class="about-grid">
+                    <div class="about-visual scroll-reveal">
+                        <div class="image-box">
+                            <img src="assets/hero_showroom.png" alt="Wood and Steel Work" class="parallax-img">
+                            <div class="experience-badge">
+                                <strong>100%</strong>
+                                <span>Local Craft</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text scroll-reveal delay-1">
+                        <div class="section-header">
+                            <span class="section-tag">Philosophy</span>
+                            <h2>Forging Heavy Elements into Beautiful Space</h2>
+                        </div>
+                        <p class="lead-text">
+                            At Iron &amp; Oak, we don't buy from templates and we don't manufacture in bulk. We work with raw steel, structural brass, and centuries-old local timber to craft architectural landmarks inside homes and offices.
+                        </p>
+                        <p class="body-text">
+                            Every joint we weld, every live-edge slab we flatten by hand, and every commercial interior we coordinate is planned with structural longevity and extreme visual distinction. We collaborate directly with creative architects, meticulous designers, and ambitious homeowners.
+                        </p>
+                        <div class="about-features">
+                            <div class="feature-bullet">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <div>
+                                    <h4>Built for Generations</h4>
+                                    <p>Heavy carbon steel and solid dense hardwoods engineered to last centuries.</p>
+                                </div>
+                            </div>
+                            <div class="feature-bullet">
+                                <i class="fa-solid fa-compass-drafting"></i>
+                                <div>
+                                    <h4>Architectural Precision</h4>
+                                    <p>Fully dimensioned CAD blueprints shared with every client before welding starts.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capabilities Section -->
+        <section class="services-section" id="services">
+            <div class="section-container">
+                <div class="section-header center-align scroll-reveal">
+                    <span class="section-tag">Capabilities</span>
+                    <h2>Our Primary Realms of Creation</h2>
+                    <p class="section-subtitle">We design and manufacture elite structures and custom pieces for residential and premium commercial clients.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card scroll-reveal">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-chair"></i>
+                        </div>
+                        <h3>Bespoke Hardwood Furniture</h3>
+                        <p>Heirloom-grade dining tables, boardroom desks, and floating credenzas. Crafted from solid American Walnut, Reclaimed Oak, and Hard Maple, embedded with custom metal joints.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> Live-edge premium slabs</li>
+                            <li><i class="fa-solid fa-check"></i> Epoxy resin and metal infills</li>
+                            <li><i class="fa-solid fa-check"></i> Modular expandable designs</li>
+                        </ul>
+                        <div class="service-bg-glow"></div>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="service-card scroll-reveal delay-1">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-stairs"></i>
+                        </div>
+                        <h3>Architectural Installations</h3>
+                        <p>High-end structural steel element integration. Sculptural floating staircases, glass-and-steel spatial dividers, hand-forged steel custom doorways, and bespoke modern fireplace surrounds.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> Floating cantilever stair systems</li>
+                            <li><i class="fa-solid fa-check"></i> Minimalist steel frame partitions</li>
+                            <li><i class="fa-solid fa-check"></i> Custom heavy security doors</li>
+                        </ul>
+                        <div class="service-bg-glow"></div>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="service-card scroll-reveal delay-2">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <h3>Premium Commercial Fit-outs</h3>
+                        <p>Turnkey interior solutions for premium hospitality, design offices, and retail showrooms. Complete bar systems, wall panelling, reception desks, and modular product displays.</p>
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> Reclaimed wood coffee bars</li>
+                            <li><i class="fa-solid fa-check"></i> Premium brass & steel shelving</li>
+                            <li><i class="fa-solid fa-check"></i> Acoustic wall panelling</li>
+                        </ul>
+                        <div class="service-bg-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bespoke Cost Estimator (Interactive Segment) -->
+        <section class="estimator-section" id="estimator">
+            <div class="section-container">
+                <div class="estimator-grid">
+                    <div class="estimator-info scroll-reveal">
+                        <div class="section-header">
+                            <span class="section-tag">Interactive Workshop Tool</span>
+                            <h2>Configure Your Dream Build</h2>
+                            <p class="lead-text">Transparency is our standard. Use our creative cost modeler to configure your bespoke build and estimate your investment instantly.</p>
+                        </div>
+                        <p class="body-text">
+                            We calculate prices based on physical raw material volumes, wood rarity, custom metal structure complexities, and finish styles. Tweak the options to see live calculations.
+                        </p>
+                        <div class="estimator-metrics">
+                            <div class="metric">
+                                <span class="metric-value" id="calcWoodVol">0.0</span>
+                                <span class="metric-unit">Board Ft Wood</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value" id="calcSteelWt">0</span>
+                                <span class="metric-unit">Lbs Carbon Steel</span>
+                            </div>
+                        </div>
+                        <div class="calc-badge">
+                            <i class="fa-solid fa-circle-info"></i> Note: This is an estimated range for high-end local sourcing.
+                        </div>
+                    </div>
+                    
+                    <div class="estimator-card scroll-reveal delay-1">
+                        <div class="calc-header">
+                            <h3>Bespoke Investment Estimate</h3>
+                            <div class="price-display">
+                                <span class="currency">$</span><span class="price-val" id="estimatedPrice">3,200</span>
+                                <span class="price-range" id="priceRange">($2,800 - $3,600)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="calc-form">
+                            <!-- Field 1: Project Class -->
+                            <div class="calc-field">
+                                <label for="projectType"><i class="fa-solid fa-cube"></i> Project Category</label>
+                                <select id="projectType" class="calc-input">
+                                    <option value="furniture">Bespoke Hardwood Dining Table</option>
+                                    <option value="staircase">Floating Steel &amp; Timber Staircase (Per Step)</option>
+                                    <option value="commercial">Bespoke Commercial Service Counter</option>
+                                </select>
+                            </div>
+                            
+                            <!-- Field 2: Sizing Scale (Slider) -->
+                            <div class="calc-field">
+                                <div class="slider-labels">
+                                    <label for="projectScale"><i class="fa-solid fa-up-right-and-down-left-from-center"></i> Size / Dimensions</label>
+                                    <span id="scaleValue">8 feet long</span>
+                                </div>
+                                <input type="range" id="projectScale" class="calc-slider" min="4" max="16" value="8">
+                            </div>
+                            
+                            <!-- Field 3: Premium Wood Selection -->
+                            <div class="calc-field">
+                                <label><i class="fa-solid fa-tree"></i> Timber Species Select</label>
+                                <div class="calc-radio-group">
+                                    <label class="radio-tile">
+                                        <input type="radio" name="woodType" value="oak" checked>
+                                        <span class="tile-content">
+                                            <span class="tile-title">Reclaimed Oak</span>
+                                            <span class="tile-desc">Warm, highly textured</span>
+                                        </span>
+                                    </label>
+                                    <label class="radio-tile">
+                                        <input type="radio" name="woodType" value="walnut">
+                                        <span class="tile-content">
+                                            <span class="tile-title">Black Walnut</span>
+                                            <span class="tile-desc">Luxury, deep chocolate</span>
+                                        </span>
+                                    </label>
+                                    <label class="radio-tile">
+                                        <input type="radio" name="woodType" value="ash">
+                                        <span class="tile-content">
+                                            <span class="tile-title">White Ash</span>
+                                            <span class="tile-desc">Bright, heavy grain</span>
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <!-- Field 4: Custom Steel Complexity -->
+                            <div class="calc-field">
+                                <label for="steelOption"><i class="fa-solid fa-industry"></i> Steel Frame &amp; Finish</label>
+                                <select id="steelOption" class="calc-input">
+                                    <option value="standard">Raw Steel Frame (Industrial Oil Finish)</option>
+                                    <option value="powder">Heavy Black Powder Coated Steel</option>
+                                    <option value="brass">Bespoke Raw Polished Brass Accents</option>
+                                </select>
+                            </div>
+                            
+                            <!-- Trigger Form Action -->
+                            <button type="button" class="btn btn-primary btn-block" id="btnEstimatorLock">
+                                <span>Lock in this configuration</span>
+                                <i class="fa-solid fa-lock"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Showcase Section -->
+        <section class="portfolio-section" id="portfolio">
+            <div class="section-container">
+                <div class="portfolio-header scroll-reveal">
+                    <div class="section-header">
+                        <span class="section-tag">Showcase Portfolio</span>
+                        <h2>Physical Creations</h2>
+                    </div>
+                    
+                    <!-- Filter Control Buttons -->
+                    <div class="portfolio-filters" id="portfolioFilters" role="tablist">
+                        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Works</button>
+                        <button class="filter-btn" data-filter="furniture" role="tab" aria-selected="false">Furniture</button>
+                        <button class="filter-btn" data-filter="architectural" role="tab" aria-selected="false">Architectural</button>
+                        <button class="filter-btn" data-filter="commercial" role="tab" aria-selected="false">Commercial</button>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Grid -->
+                <div class="portfolio-grid" id="portfolioGrid">
+                    <!-- Project 1 (Furniture) -->
+                    <div class="portfolio-item show scroll-reveal" data-category="furniture">
+                        <div class="portfolio-image-wrapper">
+                            <img src="assets/dining_table.png" alt="Black Walnut Luxury Dining Table">
+                            <div class="portfolio-overlay">
+                                <div class="overlay-details">
+                                    <span class="proj-category">Bespoke Fine Furniture</span>
+                                    <h3>The Penthouse Walnut</h3>
+                                    <p>8-seater live edge dining table with architectural steel frame, built for a luxury apartment.</p>
+                                    <a href="#contact" class="proj-link"><i class="fa-solid fa-arrow-right-long"></i> Request Similar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 (Architectural) -->
+                    <div class="portfolio-item show scroll-reveal delay-1" data-category="architectural">
+                        <div class="portfolio-image-wrapper">
+                            <img src="assets/floating_staircase.png" alt="Floating Oak and Steel Staircase">
+                            <div class="portfolio-overlay">
+                                <div class="overlay-details">
+                                    <span class="proj-category">Architectural Installations</span>
+                                    <h3>Floating Spine Staircase</h3>
+                                    <p>Solid white oak treads supported by custom powder-coated central steel spine.</p>
+                                    <a href="#contact" class="proj-link"><i class="fa-solid fa-arrow-right-long"></i> Request Similar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 (Commercial) -->
+                    <div class="portfolio-item show scroll-reveal delay-2" data-category="commercial">
+                        <div class="portfolio-image-wrapper">
+                            <img src="assets/commercial_bar.png" alt="Bespoke Coffee Bar Counter">
+                            <div class="portfolio-overlay">
+                                <div class="overlay-details">
+                                    <span class="proj-category">Commercial Spaces</span>
+                                    <h3>Modern Roast Espresso Bar</h3>
+                                    <p>18-foot custom reclaimed oak and glowing raw brass commercial cafe service hub.</p>
+                                    <a href="#contact" class="proj-link"><i class="fa-solid fa-arrow-right-long"></i> Request Similar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section">
+            <div class="section-container">
+                <div class="section-header center-align scroll-reveal">
+                    <span class="section-tag">Testimonials</span>
+                    <h2>What Our Clients Forge</h2>
+                    <p class="section-subtitle">Real feedback from residential and corporate clients who commissioned custom builds.</p>
+                </div>
+                
+                <div class="testimonials-carousel-wrapper scroll-reveal">
+                    <div class="testimonials-slider" id="testimonialsSlider">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="quote-text">
+                                The live-edge walnut dining table Iron &amp; Oak built for our showroom is the focal point of the entire office. Everyone who walks in comments on it. The custom bronze accents are absolute perfection.
+                            </p>
+                            <div class="client-info">
+                                <strong>Marcus Vance</strong>
+                                <span>Creative Director, Studio Vance Architectonics</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="quote-text">
+                                We commissioned a custom floating oak staircase with industrial metal support columns. Not only is it an engineering marvel that feels incredibly strong, but it looks like a sculpture in our foyer.
+                            </p>
+                            <div class="client-info">
+                                <strong>Elena Rostova</strong>
+                                <span>Homeowner, Hillside Estate</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                            <p class="quote-text">
+                                Extreme craftsmanship, professional timelines, and transparent pricing. The estimator tool on their site gave us an accurate baseline, and they executed our commercial cafe bar ahead of schedule!
+                            </p>
+                            <div class="client-info">
+                                <strong>David Sterling</strong>
+                                <span>Co-Founder, Sterling Craft Roasters</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slider Navigation -->
+                    <div class="carousel-nav">
+                        <button class="carousel-btn prev-btn" id="prevTestimonial" aria-label="Previous Testimonial">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-indicators" id="carouselIndicators">
+                            <span class="indicator active" data-slide="0"></span>
+                            <span class="indicator" data-slide="1"></span>
+                            <span class="indicator" data-slide="2"></span>
+                        </div>
+                        <button class="carousel-btn next-btn" id="nextTestimonial" aria-label="Next Testimonial">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking & Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <div class="contact-grid">
+                    <div class="contact-details scroll-reveal">
+                        <div class="section-header">
+                            <span class="section-tag">Start A Build</span>
+                            <h2>Let's Discuss Your Project Vision</h2>
+                            <p class="lead-text">Every custom project starts with a conversation. Let us know what you want to forge.</p>
+                        </div>
+                        
+                        <div class="contact-info-list">
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                                <div class="text-box">
+                                    <span>Call our workshop</span>
+                                    <strong>+1 (555) 890-2040</strong>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="text-box">
+                                    <span>Email details</span>
+                                    <strong>build@ironandoak.studio</strong>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="text-box">
+                                    <span>Visit our showroom</span>
+                                    <strong>742 Craftsmith Way, Suite A, Metropolis, NY</strong>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="showroom-hours">
+                            <h4>Showroom Hours:</h4>
+                            <ul>
+                                <li><span>Mon - Fri:</span> <strong>9:00 AM - 6:00 PM</strong></li>
+                                <li><span>Saturday:</span> <strong>10:00 AM - 4:00 PM</strong></li>
+                                <li><span>Sunday:</span> <strong>By Appointment Only</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-card scroll-reveal delay-1">
+                        <form id="projectBookingForm" action="#" method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="clientName">Your Name</label>
+                                    <input type="text" id="clientName" required placeholder="John Doe" class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label for="clientEmail">Email Address</label>
+                                    <input type="email" id="clientEmail" required placeholder="john@example.com" class="form-input">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="clientPhone">Phone Number</label>
+                                    <input type="tel" id="clientPhone" placeholder="+1 (555) 000-0000" class="form-input">
+                                </div>
+                                <div class="form-group">
+                                    <label for="approxBudget">Approximate Budget Target</label>
+                                    <select id="approxBudget" class="form-input">
+                                        <option value="under_3k">Under $3,000</option>
+                                        <option value="3k_8k" selected>$3,000 - $8,000</option>
+                                        <option value="8k_15k">$8,000 - $15,000</option>
+                                        <option value="above_15k">$15,000+</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <!-- Creative Interactive Component: Form Project Scope Tags -->
+                            <div class="form-group">
+                                <label>What are we forging? (Select all that apply)</label>
+                                <div class="scope-tags" id="scopeTags">
+                                    <span class="scope-tag active" data-tag="Bespoke Furniture">Bespoke Furniture</span>
+                                    <span class="scope-tag" data-tag="Metal Architectural Fabrication">Architectural Metal</span>
+                                    <span class="scope-tag" data-tag="Epoxy Design">Epoxy Design</span>
+                                    <span class="scope-tag" data-tag="Commercial Bar/Counter">Commercial Fit-Out</span>
+                                    <span class="scope-tag" data-tag="Floating Stairs">Floating Stairs</span>
+                                </div>
+                                <!-- Hidden input to hold tag selections -->
+                                <input type="hidden" name="projectScopes" id="projectScopes" value="Bespoke Furniture">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="projectDetails">Detail Your Vision</label>
+                                <textarea id="projectDetails" rows="4" placeholder="Describe wood species preference, estimated dimension needs, or architectural constraints..." class="form-input"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block" id="btnFormSubmit">
+                                <span>Forge Project Request</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            
+                            <div class="form-success-message" id="formSuccessMessage">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <div>
+                                    <h4>Request Sent successfully!</h4>
+                                    <p>Our master craftsman will call you in 24-48 business hours to review drawings.</p>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="brand-logo">
+                        <span class="logo-metal">IRON</span><span class="logo-divider">&amp;</span><span class="logo-wood">OAK</span>
+                    </a>
+                    <p class="footer-desc">
+                        A local design-build architectural wood &amp; metal fabrication shop. Crafting elite heavy elements for modern high-end environments.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Direct Access</h4>
+                    <ul>
+                        <li><a href="#about">Philosophy</a></li>
+                        <li><a href="#services">Our Capabilities</a></li>
+                        <li><a href="#estimator">Investment Estimator</a></li>
+                        <li><a href="#portfolio">Our Masterpieces</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Custom Requests</h4>
+                    <ul>
+                        <li><a href="#contact">Consultation Booking</a></li>
+                        <li><a href="#contact">Architect Partnerships</a></li>
+                        <li><a href="#contact">Local Timber Sourcing</a></li>
+                        <li><a href="#contact">FAQ &amp; Sizing Guides</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>The Forge Newsletter</h4>
+                    <p>Get quarterly updates on raw timber loads and custom build logs.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" required placeholder="Enter your email" class="newsletter-input">
+                        <button type="submit" class="newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                    <div class="newsletter-success" id="newsletterSuccess">Subscribed!</div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Iron &amp; Oak Studio. All rights reserved. Locally designed and forged with meticulous precision.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Craft</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
